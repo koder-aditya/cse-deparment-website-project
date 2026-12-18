@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Inquiry | Dept. of CSE - MMEC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-flex">
+            <div class="brand">
+                <h1>Department of Computer Science &amp; Engineering</h1>
+                <p>M.M. Engineering College, MM(DU), Mullana, Ambala</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Dept</a></li>
+                    <li><a href="courses.html">Courses &amp; Labs</a></li>
+                    <li><a href="faculty.html">Faculty</a></li>
+                    <li><a href="contact.html" class="active">Student Inquiry</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title">Student Inquiry &amp; Feedback Form</h2>
+        <p style="margin-bottom: 20px;">Have a question regarding courses, lab schedules, or project submissions? Fill out the form below to send a message to the CSE Department office.</p>
+
+        <div class="form-box">
+            <form id="inquiryForm">
+                <div class="form-group">
+                    <label for="studentName">Full Name *</label>
+                    <input type="text" id="studentName" name="studentName" placeholder="e.g., Aditya Kumar Mishra" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="rollNo">University Roll Number *</label>
+                    <input type="text" id="rollNo" name="rollNo" placeholder="e.g., 1125XXXX" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" placeholder="student@mmumullana.org" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number (10 digits)</label>
+                    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="9876543210">
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Inquiry Category *</label>
+                    <select id="category" name="category" required>
+                        <option value="">-- Select a Topic --</option>
+                        <option value="Academic / Syllabus">Academic / Syllabus</option>
+                        <option value="Lab &amp; Practical Support">Lab &amp; Practical Support</option>
+                        <option value="Project Submission">Project Submission</option>
+                        <option value="General Feedback">General Feedback</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message / Query *</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Write your query here..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn">Submit Inquiry</button>
+            </form>
+
+            <div id="confirmationBox" class="confirmation-box"></div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p><strong>Department of Computer Science &amp; Engineering</strong> | M.M. Engineering College, Mullana, Ambala</p>
+            <p>Academic Web Project developed by Aditya Kumar Mishra (B.Tech CSE) using HTML5, CSS3 &amp; Minimal JavaScript.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
